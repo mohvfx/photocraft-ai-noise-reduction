@@ -1,5 +1,15 @@
 # AI Noise Reduction
 
+## ⚠️ PhotoCraft Companion requis (obligatoire)
+
+Ce plugin **ne fonctionne pas** avec le PhotoCraft Companion d'origine (v2.2.6 standard). Vous devez impérativement utiliser le **Companion modifié** qui inclut le support de `AiTask::NoiseReduction`.
+
+- **Dépôt du Companion modifié** : https://github.com/mohvfx/photocraft-companion-ai-plugins
+- **Téléchargement du binaire** : allez dans l'onglet **Releases** du dépôt ci-dessus, ou compilez depuis les sources.
+- Sans ce Companion modifié, le plugin ne sera pas reconnu et l'exécution échouera.
+
+---
+
 **English:**
 Reduce digital noise and clean images using SCUNet Color Real PSNR. The plugin runs locally through PhotoCraft's native AI engine on CPU.
 
