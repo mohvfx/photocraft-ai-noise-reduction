@@ -2,6 +2,8 @@
 
 ## ⚠️ PhotoCraft Companion requis (obligatoire)
 
+<img width="1254" height="1254" alt="PhotoCraft _ puissance IA, liberté créative" src="https://github.com/user-attachments/assets/743d8b17-1104-417c-86c5-a0acfb75d999" />
+
 Ce plugin **ne fonctionne pas** avec le PhotoCraft Companion d'origine (v2.2.6 standard). Vous devez impérativement utiliser le **Companion modifié** qui inclut le support de `AiTask::NoiseReduction`.
 
 - **Dépôt du Companion modifié** : https://github.com/mohvfx/photocraft-companion-ai-plugins
