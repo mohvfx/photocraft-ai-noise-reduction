@@ -7,10 +7,10 @@ Reduce digital noise and clean images using SCUNet Color Real PSNR. The plugin r
 - scunet_color_real_psnr.onnx: https://huggingface.co/Heliosoph/scunet-onnx
 - scunet_color_real_psnr.onnx.data: https://huggingface.co/Heliosoph/scunet-onnx
 
-**Русский:**
-Снижение цифрового шума и очистка изображений с помощью SCUNet Color Real PSNR. Плагин выполняется локально через встроенный ИИ-движок PhotoCraft на CPU.
+**Français:**
+Réduit le bruit numérique et nettoie les images avec SCUNet Color Real PSNR. Le plugin s'exécute localement via le moteur IA natif de PhotoCraft sur CPU.
 
-## Ссылки на веса модели:
+## Liens vers les poids du modèle:
 - scunet_color_real_psnr.onnx: https://huggingface.co/Heliosoph/scunet-onnx
 - scunet_color_real_psnr.onnx.data: https://huggingface.co/Heliosoph/scunet-onnx
 
