@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24">
+  <defs>
+    <clipPath id="clip-path-1">
+      <path d="M12.432 11.245 C12.833 11.482 12.965 11.999 12.728 12.399 C12.491 12.799 11.974 12.931 11.574 12.694 C11.174 12.457 11.042 11.941 11.279 11.541 C11.516 11.141 12.032 11.008 12.432 11.245 Z"/>
+    </clipPath>
+  </defs>
+  <title>icon.svg</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <circle cx="12" cy="12" r="9" fill="none" stroke="#000000" stroke-width="2"/>
+    <path d="M7 12 L17 12 M12 7 L12 17" fill="#000000" stroke="#000000" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="6.977" cy="12" r="0.842" fill="#ff0000"/>
+    <g>
+      <g clip-path="url(#clip-path-1)">
+        <image x="11.161" y="11.128" width="1.684" height="1.684" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAuUlEQVR4nB3Ou0qDQRBA4TO7MyYLIhgVUomFL+D7P4aVpVaCQi4Qyew/uyNJd/iqo+9vr1lzECbsHo3vF+W4hbgR0hW1GLS+MB1Od5Vo4A+DLMCxopdKIBHGrMyo5MyrjVB0kRXDlG6FkzT6rtE/hcUK0Q3NsSKnMKn0c2O33/Dl95y1sq6OWq80h1bgx4xf3/CRzwwRnmxPyevNdYKchRhKpnDxCENdCyEFr8qfKrezs50HvCjrdP4BgsNc/LskoxoAAAAASUVORK5CYII="/>
+      </g>
+    </g>
+    <circle cx="12.03" cy="17.023" r="0.842" fill="#ffbf00"/>
+    <circle cx="17.023" cy="12" r="0.842" fill="#0000ff"/>
+    <circle cx="12.03" cy="6.978" r="0.842" fill="#00ff00"/>
+  </g>
+</svg>
